@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>已成功登出 - DocLink</title>
+    <style>
+        /* 設定整個網頁的基礎樣式 */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex; /* 使用彈性盒模型來排版 */
+            justify-content: center; /* 垂直置中 */
+            align-items: center; /* 水平置中 */
+            min-height: 100vh; /* 高度至少佔滿整個視窗 */
+            /* 修改重點：背景色改為粉藍色漸層，呼應圖片風格 */
+            background: linear-gradient(135deg, #fff1f2 0%, #e0f2fe 100%);
+            font-family: Arial, sans-serif;
+        }
+
+        /* 圖片容器的樣式 */
+        .image-container {
+            /* 修改重點：圖片縮小為原來的 80% */
+            max-width: 640px; /* 原本是 800px，縮小 80% */
+            width: 80%;       /* 在手機版佔螢幕寬度的 80% */
+            
+            box-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07); /* 調整陰影讓它更立體 */
+            border-radius: 16px; /* 圓角稍微加大 */
+            overflow: hidden; /* 確保圖片圓角不被切掉 */
+            background-color: white; /* 圖片容器維持白底，突出圖片 */
+        }
+
+        /* 圖片本身的設定 */
+        .image-container img {
+            width: 100%; /* 圖片寬度填滿容器 */
+            height: auto; /* 高度自動調整，保持比例 */
+            display: block; /* 消除圖片底部的微小空隙 */
+        }
+        
+        /* 移除了按鈕的相關樣式 */
+    </style>
+</head>
+<body>
+
+    <div class="image-container">
+        <img src="logout.jpg" alt="You have been successfully logged out">
+    </div>
+    
+    </body>
+</html>
